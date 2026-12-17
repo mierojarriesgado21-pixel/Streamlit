@@ -1,13 +1,15 @@
 import streamlit as st
 
+
 st.markdown("""
 <style>
-/* Main background */
+
+/* MAIN BACKGROUND */
 .stApp {
     background-color: #EAF4FF;
 }
 
-/* Main container */
+/* MAIN CONTAINER */
 .block-container {
     max-width: 1100px;
     padding-top: 2rem;
@@ -15,55 +17,67 @@ st.markdown("""
     padding-right: 3rem;
 }
 
-/* Title */
+/* TITLE */
 h1 {
     color: #123B70 !important;
     text-align: center;
     font-size: 45px !important;
-    font-weight: bold;
+    font-weight: bold !important;
 }
 
-/* Subtitle */
-.stApp p {
-    color: #222222;
-    font-size: 18px;
-}
-
-/* Questions */
-.stRadio label {
-    color: #111111 !important;
-    font-size: 19px !important;
-    font-weight: 500;
-}
-
-/* Radio button text */
-.stRadio div[role="radiogroup"] label p {
-    color: #111111 !important;
-    font-size: 18px !important;
-}
-
-/* Form background */
+/* FORM */
 div[data-testid="stForm"] {
-    background-color: white;
-    padding: 25px;
-    border-radius: 15px;
-    border: 2px solid #B5D5F5;
+    background-color: white !important;
+    padding: 25px !important;
+    border-radius: 15px !important;
+    border: 2px solid #123B70 !important;
 }
 
-/* Headings */
+/* QUESTION TEXT */
+div[data-testid="stWidgetLabel"] p {
+    color: #123B70 !important;
+    font-size: 23px !important;
+    font-weight: 800 !important;
+    opacity: 1 !important;
+}
+
+/* QUESTION RADIO BOX */
+div[data-testid="stRadio"] {
+    background-color: white !important;
+    border: 1.5px solid #333333 !important;
+    border-radius: 12px !important;
+    padding: 18px !important;
+    margin-bottom: 18px !important;
+}
+
+/* CHOICES */
+div[data-testid="stRadio"] label p {
+    color: #111111 !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    opacity: 1 !important;
+}
+
+/* RADIO BUTTON */
+div[data-testid="stRadio"] input {
+    accent-color: #1261A0 !important;
+}
+
+/* HEADINGS */
 h2, h3 {
     color: #123B70 !important;
 }
 
-/* Submit button */
+/* SUBMIT BUTTON */
 .stButton button,
 .stFormSubmitButton button {
-    background-color: #1261A0;
+    background-color: #1261A0 !important;
     color: white !important;
-    border-radius: 10px;
-    font-size: 18px;
-    font-weight: bold;
-    padding: 10px 25px;
+    border: 2px solid #0A3D68 !important;
+    border-radius: 10px !important;
+    font-size: 18px !important;
+    font-weight: bold !important;
+    padding: 10px 25px !important;
 }
 
 </style>
