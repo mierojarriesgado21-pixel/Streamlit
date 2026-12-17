@@ -2,41 +2,88 @@ import streamlit as st
 
 st.markdown("""
 <style>
+/* Main background */
 .stApp {
-    background-color: #00FFFF;
+    background-color: #EAF4FF;
 }
 
+/* Main container */
+.block-container {
+    max-width: 1100px;
+    padding-top: 2rem;
+    padding-left: 3rem;
+    padding-right: 3rem;
+}
+
+/* Title */
 h1 {
-    color: #1E3A8A;
+    color: #123B70 !important;
     text-align: center;
+    font-size: 45px !important;
+    font-weight: bold;
 }
 
+/* Subtitle */
+.stApp p {
+    color: #222222;
+    font-size: 18px;
+}
+
+/* Questions */
+.stRadio label {
+    color: #111111 !important;
+    font-size: 19px !important;
+    font-weight: 500;
+}
+
+/* Radio button text */
+.stRadio div[role="radiogroup"] label p {
+    color: #111111 !important;
+    font-size: 18px !important;
+}
+
+/* Form background */
+div[data-testid="stForm"] {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #B5D5F5;
+}
+
+/* Headings */
 h2, h3 {
-    color: #000000;
+    color: #123B70 !important;
 }
 
-.stButton button {
-    background-color: #00FFFF;
-    color: white;
+/* Submit button */
+.stButton button,
+.stFormSubmitButton button {
+    background-color: #1261A0;
+    color: white !important;
     border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 25px;
 }
+
 </style>
 """, unsafe_allow_html=True)
 
 
+
 st.title("Quiz App📝")
-st.write("Answeri ang lima nko ka pangutana!")
+st.markdown("Answeri ang lima nko ka pangutana")
 
 question = [
     {
-        "Question": "1. Gwapo ba si Maam Zoe T. Dacoseo",
+        "Question": "1. Gwapo ba si Maam Zoe?",
         "Option": ["Gwapa gamay", "Gwapa Kaau", "Tama tama ra", "Dili"],
         "Answer": "Gwapa Kaau"
     },
     {
-        "Question": "2. Kinsay nag patay kay Lapu lapu?",
-        "Option": ["Alocard", "si Michael", "Majelan", "Layla"],
-        "Answer": "Majelan"
+        "Question": "2. Kinsay nag patay kay Majelan?",
+        "Option": ["Alocard", "Chou", "Lapu lapu", "Layla"],
+        "Answer": "Lapu lapu"
     },
     {
         "Question": "3. Unsay last gi ingon ni Rizal bago siya gi pusil?",
@@ -49,7 +96,7 @@ question = [
         "Answer": "Bangus"
     },
     {
-        "Question": "5. Kinsa sa pinaka Gwapo sa CM nato sa IT 5",
+        "Question": "5. Kinsa ang pinaka Gwapo sa IT5?",
         "Option": ["Jericho", "Jeperzo", "Mieroj", "Ben CJ Lagumbay"],
         "Answer": "Ben CJ Lagumbay"
 
@@ -63,11 +110,11 @@ with st.form("quiz"):
 
     for i, q in enumerate(question):
         st.write(q["Question"])
-
+        
         choice = st.radio(
             "Choice your answer:",
             q["Option"],
-            index=None,
+            index = None,
             key=f"q{i}"
         )
 
@@ -78,7 +125,7 @@ with st.form("quiz"):
 
 if submit:
     if None in answers:
-        st.warning("Please answer all questions!")
+        st.warning("Answeri kay masuko ko")
 
     else:
         correct = 0
@@ -94,7 +141,7 @@ if submit:
         st.session_state.result = {
             "Correct": correct,
             "Incorrect": incorrect,
-            "Percentage": percentage,
+            "correct_Percentage": percentage,
             "Incorrect_Percentage": incorrect_percentage,
             "Answer": answers,
         }
@@ -112,19 +159,19 @@ if "result" in st.session_state:
     col2.metric("Correct", result["Correct"])
     col3.metric("Incorrect", result["Incorrect"])
 
+    
+    st.subheader("Correct Answers:")
     st.write("Percentage of Correct Answers")
-    st.subheader("Correct Answers")
-    st.progress(result["Percentage"])
-    st.write(f"{result['Percentage'] * 100:.0f}% Correct")
+    st.progress(result["correct_Percentage"])
+    st.write(f"{result['correct_Percentage'] * 100:.0f}% Correct")
 
     
-
+    st.subheader("Incorrect Answers:")
     st.write("Percentage of Incorrect Answers")
-    st.subheader("Incorrect Answers")
     st.progress(result["Incorrect_Percentage"])
     st.write(f"{result['Incorrect_Percentage'] * 100:.0f}% Incorrect")
 
-    
+    st.write("-------------------------------------------------------------------")
 
     for i, q in enumerate(question):
         st.write(f"The Correct Answer {i + 1}: {q['Answer']}")
