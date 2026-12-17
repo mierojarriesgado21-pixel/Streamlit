@@ -1,76 +1,35 @@
 import streamlit as st
 
 
+
+
 st.markdown("""
 <style>
-
-/* MAIN BACKGROUND */
-.stApp {
-    background-color: #EAF4FF !important;
-}
-
-/* MAIN TEXT */
-.stApp p {
+ f'<p class="quiz-question">{i}. {question}</p>',
+ '<p class="quiz-subtitle">Answeri ang lima nimo ka pangutana!</p>',
+/* QUESTION FONT - 30PX */
+.quiz-question {
     color: #000000 !important;
-    opacity: 1 !important;
+    font-size: 40px !important;
+    font-weight: 900 !important;
 }
 
-/* QUESTION FONT */
-div[data-testid="stWidgetLabel"] p {
-    color: #000000 !important;
-    font-size: 23px !important;
-    font-weight: 800 !important;
-    opacity: 1 !important;
-}
-
-/* CHOICE FONT */
+/* CHOICE FONT - 20PX */
 div[data-testid="stRadio"] label p {
     color: #000000 !important;
-    font-size: 19px !important;
+    font-size: 18px !important;
     font-weight: 500 !important;
-    opacity: 1 !important;
 }
 
-/* CORRECT AND INCORRECT BOXES - WHITE */
-div[data-testid="stAlert"] {
-    background-color: #FFFFFF !important;
-    border: 1.5px solid #C5D9EF !important;
-    border-radius: 10px !important;
-    opacity: 1 !important;
-}
-
-/* TEXT INSIDE CORRECT AND INCORRECT BOXES */
-div[data-testid="stAlert"] p,
-div[data-testid="stAlert"] span {
-    color: #000000 !important;
-    opacity: 1 !important;
-    font-size: 17px !important;
-    font-weight: 600 !important;
-}
-
-/* CORRECT ANSWERS */
-h1, h2, h3, h4 {
-    color: #000000 !important;
-    opacity: 1 !important;
-}
-
-/* RESULT SECTION */
-div[data-testid="stMarkdownContainer"] p {
-    color: #000000 !important;
-    opacity: 1 !important;
-}
-
-/* SUBMIT BUTTON */
-.stButton button,
-.stFormSubmitButton button {
-    background-color: #1261A0 !important;
-    color: white !important;
-    border-radius: 10px !important;
-    font-weight: bold !important;
+/* BACKGROUND */
+.stApp {
+    background-color: #8A2BE2 !important;
 }
 
 </style>
 """, unsafe_allow_html=True)
+
+
 
 
 
