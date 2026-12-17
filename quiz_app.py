@@ -1,6 +1,77 @@
 import streamlit as st
 
 
+st.markdown("""
+<style>
+
+/* BEAUTIFUL LIGHT BLUE BACKGROUND */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #DCEEFF 0%,
+        #F0F7FF 50%,
+        #D6E9FF 100%
+    ) !important;
+}
+
+/* MAIN CONTENT */
+.block-container {
+    background: transparent !important;
+    max-width: 1100px;
+    padding-top: 2rem;
+}
+
+/* QUIZ FORM */
+div[data-testid="stForm"] {
+    background-color: #FFFFFF !important;
+    padding: 30px !important;
+    border-radius: 18px !important;
+    border: 2px solid #B5D5F5 !important;
+    box-shadow: 0 5px 18px rgba(18,59,112,0.10);
+}
+
+/* QUESTION TEXT */
+div[data-testid="stWidgetLabel"] p {
+    color: #123B70 !important;
+    font-size: 23px !important;
+    font-weight: 800 !important;
+    opacity: 1 !important;
+}
+
+/* RADIO CHOICES */
+div[data-testid="stRadio"] label p {
+    color: #172B45 !important;
+    font-size: 19px !important;
+    font-weight: 500 !important;
+    opacity: 1 !important;
+}
+
+/* REMOVE INNER BOXES */
+div[data-testid="stRadio"],
+div[data-testid="stRadio"] > div {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* TITLE */
+h1, h2, h3 {
+    color: #123B70 !important;
+}
+
+/* BUTTON */
+.stFormSubmitButton button {
+    background-color: #1769AA !important;
+    color: white !important;
+    border-radius: 10px !important;
+    border: none !important;
+    font-weight: bold !important;
+    padding: 12px 25px !important;
+}
+
+</style>
+""", unsafe_allow_html=True)
+
 
 
 
