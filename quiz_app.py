@@ -1,76 +1,66 @@
 import streamlit as st
 
-
 st.markdown("""
 <style>
 
-/* BEAUTIFUL LIGHT BLUE BACKGROUND */
+/* FORCE READABLE TEXT */
 .stApp {
-    background: linear-gradient(
-        135deg,
-        #DCEEFF 0%,
-        #F0F7FF 50%,
-        #D6E9FF 100%
-    ) !important;
+    background-color: #EAF4FF !important;
+    color: #000000 !important;
 }
 
-/* MAIN CONTENT */
-.block-container {
-    background: transparent !important;
-    max-width: 1100px;
-    padding-top: 2rem;
+/* ALL TEXT */
+.stApp p,
+.stApp span,
+.stApp label,
+.stApp small {
+    color: #000000 !important;
+    opacity: 1 !important;
 }
 
-/* QUIZ FORM */
-div[data-testid="stForm"] {
-    background-color: #FFFFFF !important;
-    padding: 30px !important;
-    border-radius: 18px !important;
-    border: 2px solid #B5D5F5 !important;
-    box-shadow: 0 5px 18px rgba(18,59,112,0.10);
-}
-
-/* QUESTION TEXT */
+/* QUESTIONS */
 div[data-testid="stWidgetLabel"] p {
-    color: #123B70 !important;
-    font-size: 23px !important;
-    font-weight: 800 !important;
-    opacity: 1 !important;
+    color: #000000 !important;
+    font-size: 22px !important;
+    font-weight: bold !important;
 }
 
-/* RADIO CHOICES */
+/* CHOICES */
 div[data-testid="stRadio"] label p {
-    color: #172B45 !important;
+    color: #000000 !important;
     font-size: 19px !important;
-    font-weight: 500 !important;
+    font-weight: 600 !important;
+}
+
+/* RESULT HEADINGS */
+h1, h2, h3, h4 {
+    color: #000000 !important;
     opacity: 1 !important;
 }
 
-/* REMOVE INNER BOXES */
-div[data-testid="stRadio"],
-div[data-testid="stRadio"] > div {
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
+/* SCORE */
+[data-testid="stMetricValue"],
+[data-testid="stMetricLabel"] {
+    color: #000000 !important;
+    opacity: 1 !important;
 }
 
-/* TITLE */
-h1, h2, h3 {
-    color: #123B70 !important;
+/* RESULT DETAILS */
+div[data-testid="stAlert"] p {
+    color: #000000 !important;
+    opacity: 1 !important;
 }
 
 /* BUTTON */
+.stButton button,
 .stFormSubmitButton button {
-    background-color: #1769AA !important;
+    background-color: #1261A0 !important;
     color: white !important;
-    border-radius: 10px !important;
-    border: none !important;
-    font-weight: bold !important;
-    padding: 12px 25px !important;
 }
 
 </style>
 """, unsafe_allow_html=True)
+
 
 
 
