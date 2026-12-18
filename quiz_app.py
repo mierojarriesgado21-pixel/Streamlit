@@ -30,12 +30,6 @@ div[data-testid="stRadio"] label p {
 """, unsafe_allow_html=True)
 
 
-
-
-
-
-
-
 st.title("Quiz App📝")
 st.markdown("Answeri ang lima nko ka pangutana")
 
@@ -65,7 +59,12 @@ question = [
         "Option": ["Jericho", "Jeperzo", "Mieroj", "Ben CJ Lagumbay"],
         "Answer": "Ben CJ Lagumbay"
 
-    }
+    },
+    {
+        "Question": "4. Pangbansang Isda",
+        "Option": ["Telapia", "Butiti", "Bangus", "Bulad"],
+        "Answer": "Bangus"
+    },
 
 ]
 
